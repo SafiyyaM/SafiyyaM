@@ -2,7 +2,7 @@
 
 ### Business IT Graduate | Aspiring Business Analyst | Software Development & QA
 
-I am a Business Information Technology graduate with an interest in understanding business needs and translating them into practical technology solutions. I enjoy working across the software development process—from analysing requirements and designing systems to development, testing, documentation and continuous improvement.
+I am a Business Information Technology graduate with an interest in understanding business needs and translating them into practical technology solutions. I enjoy working across the software development process; from analzsing requirements and designing systems to development, testing, documentation and continuous improvement.
 
 I am currently exploring **graduate opportunities, internships and entry-level roles** in Business Analysis, IT, Systems Analysis, Software Development and Software Quality Assurance.
 
@@ -39,14 +39,14 @@ I am currently exploring **graduate opportunities, internships and entry-level r
 
 ## Featured projects
 
-### HopOn — Ride-sharing and carpool booking platform
+### HopOn: Ride-sharing and carpool booking platform
 *A collaborative, full-stack academic project*
 
 Contributed as a **Project Manager and Software Engineer** to a platform designed to connect passengers and drivers, with hub-based ride booking as a key feature.
 
 My project experience included requirements coordination, development activities, technical documentation, testing and security evaluation. The wider team worked with technologies and services including React Native/Expo, a backend API, Supabase, Clerk, Stripe, Didit and Google Maps.
 
-### DiabaControl — Health management mobile application
+### DiabaControl: Health management mobile application
 *A React Native / Expo application project*
 
 Worked on application features including onboarding, user profiles, health records, data visualisations, educational video content and a food-scanning feature, with a focus on usability and persistent user data.
