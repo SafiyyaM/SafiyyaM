@@ -9,8 +9,8 @@
 
 This collaborative academic project documents the planning, design, execution and closure of software testing activities for two Android applications:
 
-- **Kb4 – Security Detonation Chamber:** shared-content scanning, URL handling, Safe Browsing verdicts, scan history and row interactions.
-- **ZenLife – Wellbeing and Digital-Boundaries Tracker:** wellbeing/activity tracking, hydration, progress calculations, cooldown behaviour, alarms, dialogs and Android application behaviour.
+- **Kb4: Security Detonation Chamber:** shared-content scanning, URL handling, Safe Browsing verdicts, scan history and row interactions.
+- **ZenLife: Wellbeing and Digital-Boundaries Tracker:** wellbeing/activity tracking, hydration, progress calculations, cooldown behaviour, alarms, dialogs and Android application behaviour.
 
 The work covers test planning, requirements traceability, black-box test design, end-to-end and integration testing, execution evidence, defect reporting, regression status and test closure.
 
@@ -34,16 +34,16 @@ The report distinguishes passed, failed, partially completed, blocked and not-ru
 ## Deliverables
 
 The source package contains:
-- Milestone 1 – Kb4 testing report
-- Milestone 2 – ZenLife testing report
+- Milestone 1: Kb4 testing report
+- Milestone 2: ZenLife testing report
 - Test Closure Report
 - Group Contribution record
 - Group demonstration video
 
-**Privacy:** Public copies of the milestone reports and group contribution record must have all six group members' student numbers redacted. The redacted group-contribution PDF is identified as such.
+**Privacy:** Public copies of the milestone reports and group contribution record has all six group members' student numbers redacted. The redacted group-contribution PDF is identified as such.
 
 ## My contribution
 
-According to the group contribution record, Safiyya Mdala contributed to Kb4 Tasks A–D and F, including requirements review, test scenarios, black-box test cases and the Requirements Traceability Matrix. She also participated in functional test execution and defect identification, and finalised Task S, the Test Closure Report.
+I, Safiyya Mdala contributed to Kb4 Tasks A–D and F, including requirements review, test scenarios, black-box test cases and the Requirements Traceability Matrix. She also participated in functional test execution and defect identification, and finalised Task S, the Test Closure Report.
 
 This was a collaborative academic group project. The project description reflects the team's work and the individual responsibilities documented in the contribution record; it does not claim sole authorship of the complete team deliverables.
